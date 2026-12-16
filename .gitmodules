@@ -50,6 +50,9 @@
 [submodule "seqmagick"]
 	path = seqmagick
 	url = https://github.com/yulab-smu/seqmagick
+[submodule "shadowtext"]
+	path = shadowtext
+	url = https://github.com/yulab-smu/shadowtext
 [submodule "shinyTempSignal"]
 	path = shinyTempSignal
 	url = https://github.com/yulab-smu/shinytempsignal
